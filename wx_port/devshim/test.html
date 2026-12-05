@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>完美跳水 · wx shim 验证</title>
+  <style>html,body{margin:0;background:#0b3d5c;overflow:hidden}</style>
+</head>
+<body>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var w=+q.get('w')||390, h=+q.get('h')||844;
+  window.__WX_WIDTH=w; window.__WX_HEIGHT=h;
+  document.documentElement.style.width=w+'px';
+  document.documentElement.style.height=h+'px';
+  document.body.style.width=w+'px';
+  document.body.style.height=h+'px';
+})();
+</script>
+<script src="./wx.js"></script>
+<script src="./require.js"></script>
+<script>
+(function(){
+  window.__bootErr = null;
+  window.__jsErrors = [];
+  window.addEventListener('error', function(e){ window.__jsErrors.push(String(e.error && e.error.stack || e.message || e)); });
+  window.addEventListener('unhandledrejection', function(e){ window.__jsErrors.push(String(e.reason && e.reason.stack || e.reason)); });
+  try {
+    __require_setRoot('/');
+    var main = require('./js/main.js');
+    main.boot({ showFps: true });
+  } catch (e) {
+    window.__bootErr = String(e && e.stack || e);
+    document.body.insertAdjacentHTML('beforeend', '<pre style="color:#fff;padding:12px;white-space:pre-wrap">'+window.__bootErr+'</pre>');
+  }
+})();
+</script>
+</body>
+</html>

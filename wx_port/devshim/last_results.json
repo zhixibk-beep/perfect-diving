@@ -1,0 +1,224 @@
+{
+  "ok": true,
+  "env": "devshim + headless Chrome，不是微信真机 / 不是微信开发者工具",
+  "errors": [],
+  "bootErr": null,
+  "jsErrors": [],
+  "levels": {
+    "count": 30,
+    "all10_and_zero_viol": true,
+    "mismatches": []
+  },
+  "l1_click": {
+    "result": {
+      "sc": 10,
+      "stars": 5,
+      "label": "完美！",
+      "passed": true,
+      "color": "#0aa35a",
+      "raw": 9.99999999637563
+    },
+    "state": "result",
+    "label": "完美！",
+    "sc": 10,
+    "unlocked": 2,
+    "stars1": 5
+  },
+  "clear30": {
+    "count": 30,
+    "all_passed": true,
+    "champ": true,
+    "firstChamp": true,
+    "flushed": true,
+    "cer": {
+      "T": 6.04993333333333,
+      "done": false,
+      "flagK": 0.5144020752636203
+    },
+    "state": "ceremony"
+  },
+  "daily": {
+    "intro_state": {
+      "state": "daily",
+      "mode": "demo",
+      "phase": "ready",
+      "rot": 0,
+      "airT": 0,
+      "entered": false,
+      "viol": 0,
+      "lvIdx": 17,
+      "low": null,
+      "lastRes": {
+        "sc": 10,
+        "stars": 5,
+        "label": "完美！",
+        "passed": true,
+        "color": "#0aa35a",
+        "raw": 9.999999989591842
+      },
+      "lastDailyRes": null,
+      "unlockedNew": false,
+      "firstChamp": true,
+      "daily": {
+        "date": "2026-11-24",
+        "idx": 17
+      },
+      "champ": true,
+      "cer": {
+        "T": 7.383233333333346,
+        "done": false,
+        "flagK": 0.8613647019344204
+      },
+      "settingsOpen": false,
+      "drawErr": null,
+      "W": 390,
+      "H": 844
+    },
+    "today": {
+      "date": "2026-11-24",
+      "idx": 17
+    },
+    "high": {
+      "sc": 10,
+      "stars": 5,
+      "label": "完美！",
+      "color": "#0aa35a",
+      "raw": 9.999860907632101,
+      "pts100": 100,
+      "daily": {
+        "sc100": 100,
+        "best": 100,
+        "improved": true,
+        "attempts": 1,
+        "ok": true
+      }
+    },
+    "low_opt": {
+      "openRot": 970.1938039064407,
+      "tuckAt": 0.12,
+      "pts": 25,
+      "label": "继续加油",
+      "color": "#7b61e8",
+      "angErr": 146.8,
+      "openH": 9.46
+    },
+    "low": {
+      "sc": 2.5,
+      "stars": 1,
+      "label": "继续加油",
+      "color": "#7b61e8",
+      "raw": 2.499992087282025,
+      "pts100": 25,
+      "daily": {
+        "sc100": 25,
+        "best": 100,
+        "improved": false,
+        "attempts": 2,
+        "ok": true
+      }
+    },
+    "high_ok": true,
+    "low_ok": true
+  },
+  "storage": {
+    "before": {
+      "unlocked": 30,
+      "champ": true,
+      "stars30": 5,
+      "daily": {
+        "best": 100,
+        "ts": 1795532571537,
+        "attempts": 2,
+        "seen": true
+      }
+    },
+    "after_reload": {
+      "unlocked": 30,
+      "champ": true,
+      "stars30": 5,
+      "daily": {
+        "best": 100,
+        "ts": 1795532571537,
+        "attempts": 2,
+        "seen": true
+      }
+    },
+    "prog_ok": true,
+    "daily_ok": true
+  },
+  "fps": {
+    "note": "浏览器 + wx shim 模拟数据，不代表微信真机",
+    "byState": {
+      "menu": {
+        "n": 13,
+        "acc": 0.2166999999999998,
+        "fps": 60,
+        "min": 60,
+        "max": 60,
+        "note": "browser/shim, not WeChat device",
+        "overlay_fps": 60,
+        "ms": 16.66,
+        "draw": 0.08
+      },
+      "levels": {
+        "n": 13,
+        "acc": 0.21659999999999952,
+        "fps": 60,
+        "min": 60,
+        "max": 60,
+        "note": "browser/shim, not WeChat device",
+        "overlay_fps": 60,
+        "ms": 16.67,
+        "draw": 0.07
+      },
+      "result": {
+        "n": 12,
+        "acc": 0.2,
+        "fps": 60,
+        "min": 60,
+        "max": 60,
+        "note": "browser/shim, not WeChat device",
+        "overlay_fps": 60,
+        "ms": 16.67,
+        "draw": 0.08
+      },
+      "ceremony": {
+        "n": 12,
+        "acc": 0.19989999999999963,
+        "fps": 60,
+        "min": 60,
+        "max": 60,
+        "note": "browser/shim, not WeChat device",
+        "overlay_fps": 60,
+        "ms": 16.67,
+        "draw": 0.3
+      },
+      "daily": {
+        "n": 12,
+        "acc": 0.19990000000000147,
+        "fps": 60,
+        "min": 60,
+        "max": 60,
+        "note": "browser/shim, not WeChat device",
+        "overlay_fps": 60,
+        "ms": 16.67,
+        "draw": 0.06
+      }
+    }
+  },
+  "shots": [
+    "wx_port/shots/390x844_menu.png",
+    "wx_port/shots/390x844_levels.png",
+    "wx_port/shots/390x844_result.png",
+    "wx_port/shots/390x844_ceremony.png",
+    "wx_port/shots/390x844_daily.png",
+    "wx_port/shots/390x844_daily_high.png",
+    "wx_port/shots/390x844_daily_low.png",
+    "wx_port/shots/360x640_menu.png",
+    "wx_port/shots/360x640_levels.png",
+    "wx_port/shots/360x640_result.png",
+    "wx_port/shots/360x640_daily.png",
+    "wx_port/shots/360x640_ceremony.png"
+  ],
+  "package": {}
+}
