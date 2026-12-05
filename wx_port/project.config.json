@@ -1,0 +1,22 @@
+{
+  "description": "完美跳水 微信小游戏",
+  "appid": "touristappid",
+  "projectname": "完美跳水",
+  "compileType": "game",
+  "libVersion": "3.5.5",
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": "devshim" },
+      { "type": "folder", "value": "shots" },
+      { "type": "file", "value": "PLAN.md" },
+      { "type": "file", "value": "PROGRESS.md" },
+      { "type": "file", "value": "README.md" }
+    ]
+  },
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "enhance": true,
+    "urlCheck": false
+  }
+}

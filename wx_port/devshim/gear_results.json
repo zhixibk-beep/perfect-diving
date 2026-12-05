@@ -1,0 +1,1145 @@
+{
+  "ok": true,
+  "env": "devshim + headless Chrome，不是微信真机 / 不是微信开发者工具",
+  "cases": [
+    {
+      "name": "390x844",
+      "w": 390,
+      "h": 844,
+      "cap": null,
+      "pages": {
+        "menu": {
+          "state": "menu",
+          "settingsOpen": false,
+          "phase": null,
+          "vis": {
+            "x": 289,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 285,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 382,
+            "bottom": 56,
+            "left": 295
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "menu",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/390x844_menu.png"
+        },
+        "settings": {
+          "state": "menu",
+          "settingsOpen": true,
+          "phase": null,
+          "vis": {
+            "x": 289,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 285,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 382,
+            "bottom": 56,
+            "left": 295
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "settings",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/390x844_settings.png"
+        },
+        "levels": {
+          "state": "levels",
+          "settingsOpen": false,
+          "phase": null,
+          "vis": {
+            "x": 289,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 285,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 382,
+            "bottom": 56,
+            "left": 295
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "levels",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/390x844_levels.png"
+        },
+        "result_l7": {
+          "state": "result",
+          "settingsOpen": false,
+          "phase": "open",
+          "vis": {
+            "x": 289,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 285,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 382,
+            "bottom": 56,
+            "left": 295
+          },
+          "bar": {
+            "x": 10,
+            "y": 64,
+            "w": 271,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "result_l7",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/390x844_result_l7.png",
+          "hud": {
+            "bar": {
+              "x": 10,
+              "y": 64,
+              "w": 271,
+              "h": 50
+            },
+            "thermo": {
+              "x": 338,
+              "y": 150,
+              "w": 38,
+              "h": 324
+            },
+            "padY": 64
+          }
+        },
+        "run_ready": {
+          "state": "run",
+          "settingsOpen": false,
+          "phase": "ready",
+          "vis": {
+            "x": 289,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 285,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 382,
+            "bottom": 56,
+            "left": 295
+          },
+          "bar": {
+            "x": 10,
+            "y": 64,
+            "w": 271,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "run_ready",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/390x844_run_ready.png"
+        },
+        "run_settings": {
+          "state": "run",
+          "settingsOpen": true,
+          "phase": "ready",
+          "vis": {
+            "x": 289,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 285,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 382,
+            "bottom": 56,
+            "left": 295
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "run_settings",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/390x844_run_settings.png",
+          "phaseBefore": "ready",
+          "phaseAfter": "ready"
+        },
+        "run_jump": {
+          "state": "run",
+          "settingsOpen": false,
+          "phase": "air",
+          "vis": {
+            "x": 289,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 285,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 382,
+            "bottom": 56,
+            "left": 295
+          },
+          "bar": {
+            "x": 10,
+            "y": 64,
+            "w": 271,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "run_jump",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/390x844_run_jump.png"
+        },
+        "daily": {
+          "state": "daily",
+          "settingsOpen": false,
+          "phase": "ready",
+          "vis": {
+            "x": 289,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 285,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 382,
+            "bottom": 56,
+            "left": 295
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "daily",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/390x844_daily.png"
+        }
+      },
+      "ok": true
+    },
+    {
+      "name": "360x640",
+      "w": 360,
+      "h": 640,
+      "cap": null,
+      "pages": {
+        "menu": {
+          "state": "menu",
+          "settingsOpen": false,
+          "phase": null,
+          "vis": {
+            "x": 259,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 255,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 352,
+            "bottom": 56,
+            "left": 265
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "menu",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/360x640_menu.png"
+        },
+        "settings": {
+          "state": "menu",
+          "settingsOpen": true,
+          "phase": null,
+          "vis": {
+            "x": 259,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 255,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 352,
+            "bottom": 56,
+            "left": 265
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "settings",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/360x640_settings.png"
+        },
+        "levels": {
+          "state": "levels",
+          "settingsOpen": false,
+          "phase": null,
+          "vis": {
+            "x": 259,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 255,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 352,
+            "bottom": 56,
+            "left": 265
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "levels",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/360x640_levels.png"
+        },
+        "result_l7": {
+          "state": "result",
+          "settingsOpen": false,
+          "phase": "open",
+          "vis": {
+            "x": 259,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 255,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 352,
+            "bottom": 56,
+            "left": 265
+          },
+          "bar": {
+            "x": 10,
+            "y": 64,
+            "w": 241,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "result_l7",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/360x640_result_l7.png",
+          "hud": {
+            "bar": {
+              "x": 10,
+              "y": 64,
+              "w": 241,
+              "h": 50
+            },
+            "thermo": {
+              "x": 308,
+              "y": 150,
+              "w": 38,
+              "h": 261.6
+            },
+            "padY": 64
+          }
+        },
+        "run_ready": {
+          "state": "run",
+          "settingsOpen": false,
+          "phase": "ready",
+          "vis": {
+            "x": 259,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 255,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 352,
+            "bottom": 56,
+            "left": 265
+          },
+          "bar": {
+            "x": 10,
+            "y": 64,
+            "w": 241,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "run_ready",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/360x640_run_ready.png"
+        },
+        "run_settings": {
+          "state": "run",
+          "settingsOpen": true,
+          "phase": "ready",
+          "vis": {
+            "x": 259,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 255,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 352,
+            "bottom": 56,
+            "left": 265
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "run_settings",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/360x640_run_settings.png",
+          "phaseBefore": "ready",
+          "phaseAfter": "ready"
+        },
+        "run_jump": {
+          "state": "run",
+          "settingsOpen": false,
+          "phase": "air",
+          "vis": {
+            "x": 259,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 255,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 352,
+            "bottom": 56,
+            "left": 265
+          },
+          "bar": {
+            "x": 10,
+            "y": 64,
+            "w": 241,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "run_jump",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/360x640_run_jump.png"
+        },
+        "daily": {
+          "state": "daily",
+          "settingsOpen": false,
+          "phase": "ready",
+          "vis": {
+            "x": 259,
+            "y": 64,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 255,
+            "y": 60,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 24,
+            "right": 352,
+            "bottom": 56,
+            "left": 265
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "daily",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/360x640_daily.png"
+        }
+      },
+      "ok": true
+    },
+    {
+      "name": "430x932_notch",
+      "w": 430,
+      "h": 932,
+      "cap": {
+        "width": 87,
+        "height": 32,
+        "top": 48,
+        "right": 422,
+        "bottom": 80,
+        "left": 335
+      },
+      "pages": {
+        "menu": {
+          "state": "menu",
+          "settingsOpen": false,
+          "phase": null,
+          "vis": {
+            "x": 329,
+            "y": 88,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 325,
+            "y": 84,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 48,
+            "right": 422,
+            "bottom": 80,
+            "left": 335
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "menu",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/430x932_notch_menu.png"
+        },
+        "settings": {
+          "state": "menu",
+          "settingsOpen": true,
+          "phase": null,
+          "vis": {
+            "x": 329,
+            "y": 88,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 325,
+            "y": 84,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 48,
+            "right": 422,
+            "bottom": 80,
+            "left": 335
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "settings",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/430x932_notch_settings.png"
+        },
+        "levels": {
+          "state": "levels",
+          "settingsOpen": false,
+          "phase": null,
+          "vis": {
+            "x": 329,
+            "y": 88,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 325,
+            "y": 84,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 48,
+            "right": 422,
+            "bottom": 80,
+            "left": 335
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "levels",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/430x932_notch_levels.png"
+        },
+        "result_l7": {
+          "state": "result",
+          "settingsOpen": false,
+          "phase": "open",
+          "vis": {
+            "x": 329,
+            "y": 88,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 325,
+            "y": 84,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 48,
+            "right": 422,
+            "bottom": 80,
+            "left": 335
+          },
+          "bar": {
+            "x": 10,
+            "y": 88,
+            "w": 311,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "result_l7",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/430x932_notch_result_l7.png",
+          "hud": {
+            "bar": {
+              "x": 10,
+              "y": 88,
+              "w": 311,
+              "h": 50
+            },
+            "thermo": {
+              "x": 378,
+              "y": 174,
+              "w": 38,
+              "h": 324
+            },
+            "padY": 88
+          }
+        },
+        "run_ready": {
+          "state": "run",
+          "settingsOpen": false,
+          "phase": "ready",
+          "vis": {
+            "x": 329,
+            "y": 88,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 325,
+            "y": 84,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 48,
+            "right": 422,
+            "bottom": 80,
+            "left": 335
+          },
+          "bar": {
+            "x": 10,
+            "y": 88,
+            "w": 311,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "run_ready",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/430x932_notch_run_ready.png"
+        },
+        "run_settings": {
+          "state": "run",
+          "settingsOpen": true,
+          "phase": "ready",
+          "vis": {
+            "x": 329,
+            "y": 88,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 325,
+            "y": 84,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 48,
+            "right": 422,
+            "bottom": 80,
+            "left": 335
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "run_settings",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/430x932_notch_run_settings.png",
+          "phaseBefore": "ready",
+          "phaseAfter": "ready"
+        },
+        "run_jump": {
+          "state": "run",
+          "settingsOpen": false,
+          "phase": "air",
+          "vis": {
+            "x": 329,
+            "y": 88,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 325,
+            "y": 84,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 48,
+            "right": 422,
+            "bottom": 80,
+            "left": 335
+          },
+          "bar": {
+            "x": 10,
+            "y": 88,
+            "w": 311,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "run_jump",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/430x932_notch_run_jump.png"
+        },
+        "daily": {
+          "state": "daily",
+          "settingsOpen": false,
+          "phase": "ready",
+          "vis": {
+            "x": 329,
+            "y": 88,
+            "w": 44,
+            "h": 44
+          },
+          "hit": {
+            "x": 325,
+            "y": 84,
+            "w": 52,
+            "h": 52
+          },
+          "cap": {
+            "width": 87,
+            "height": 32,
+            "top": 48,
+            "right": 422,
+            "bottom": 80,
+            "left": 335
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "daily",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/430x932_notch_daily.png"
+        }
+      },
+      "ok": true
+    },
+    {
+      "name": "393x851_android",
+      "w": 393,
+      "h": 851,
+      "cap": {
+        "width": 90,
+        "height": 36,
+        "top": 12,
+        "right": 385,
+        "bottom": 48,
+        "left": 295
+      },
+      "pages": {
+        "menu": {
+          "state": "menu",
+          "settingsOpen": false,
+          "phase": null,
+          "vis": {
+            "x": 288,
+            "y": 57,
+            "w": 46,
+            "h": 46
+          },
+          "hit": {
+            "x": 284,
+            "y": 53,
+            "w": 54,
+            "h": 54
+          },
+          "cap": {
+            "width": 90,
+            "height": 36,
+            "top": 12,
+            "right": 385,
+            "bottom": 48,
+            "left": 295
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "menu",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/393x851_android_menu.png"
+        },
+        "settings": {
+          "state": "menu",
+          "settingsOpen": true,
+          "phase": null,
+          "vis": {
+            "x": 288,
+            "y": 57,
+            "w": 46,
+            "h": 46
+          },
+          "hit": {
+            "x": 284,
+            "y": 53,
+            "w": 54,
+            "h": 54
+          },
+          "cap": {
+            "width": 90,
+            "height": 36,
+            "top": 12,
+            "right": 385,
+            "bottom": 48,
+            "left": 295
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "settings",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/393x851_android_settings.png"
+        },
+        "levels": {
+          "state": "levels",
+          "settingsOpen": false,
+          "phase": null,
+          "vis": {
+            "x": 288,
+            "y": 57,
+            "w": 46,
+            "h": 46
+          },
+          "hit": {
+            "x": 284,
+            "y": 53,
+            "w": 54,
+            "h": 54
+          },
+          "cap": {
+            "width": 90,
+            "height": 36,
+            "top": 12,
+            "right": 385,
+            "bottom": 48,
+            "left": 295
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "levels",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/393x851_android_levels.png"
+        },
+        "result_l7": {
+          "state": "result",
+          "settingsOpen": false,
+          "phase": "open",
+          "vis": {
+            "x": 288,
+            "y": 57,
+            "w": 46,
+            "h": 46
+          },
+          "hit": {
+            "x": 284,
+            "y": 53,
+            "w": 54,
+            "h": 54
+          },
+          "cap": {
+            "width": 90,
+            "height": 36,
+            "top": 12,
+            "right": 385,
+            "bottom": 48,
+            "left": 295
+          },
+          "bar": {
+            "x": 10,
+            "y": 56,
+            "w": 270,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "result_l7",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/393x851_android_result_l7.png",
+          "hud": {
+            "bar": {
+              "x": 10,
+              "y": 56,
+              "w": 270,
+              "h": 50
+            },
+            "thermo": {
+              "x": 341,
+              "y": 142,
+              "w": 38,
+              "h": 324
+            },
+            "padY": 56
+          }
+        },
+        "run_ready": {
+          "state": "run",
+          "settingsOpen": false,
+          "phase": "ready",
+          "vis": {
+            "x": 288,
+            "y": 57,
+            "w": 46,
+            "h": 46
+          },
+          "hit": {
+            "x": 284,
+            "y": 53,
+            "w": 54,
+            "h": 54
+          },
+          "cap": {
+            "width": 90,
+            "height": 36,
+            "top": 12,
+            "right": 385,
+            "bottom": 48,
+            "left": 295
+          },
+          "bar": {
+            "x": 10,
+            "y": 56,
+            "w": 270,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "run_ready",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/393x851_android_run_ready.png"
+        },
+        "run_settings": {
+          "state": "run",
+          "settingsOpen": true,
+          "phase": "ready",
+          "vis": {
+            "x": 288,
+            "y": 57,
+            "w": 46,
+            "h": 46
+          },
+          "hit": {
+            "x": 284,
+            "y": 53,
+            "w": 54,
+            "h": 54
+          },
+          "cap": {
+            "width": 90,
+            "height": 36,
+            "top": 12,
+            "right": 385,
+            "bottom": 48,
+            "left": 295
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "run_settings",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/393x851_android_run_settings.png",
+          "phaseBefore": "ready",
+          "phaseAfter": "ready"
+        },
+        "run_jump": {
+          "state": "run",
+          "settingsOpen": false,
+          "phase": "air",
+          "vis": {
+            "x": 288,
+            "y": 57,
+            "w": 46,
+            "h": 46
+          },
+          "hit": {
+            "x": 284,
+            "y": 53,
+            "w": 54,
+            "h": 54
+          },
+          "cap": {
+            "width": 90,
+            "height": 36,
+            "top": 12,
+            "right": 385,
+            "bottom": 48,
+            "left": 295
+          },
+          "bar": {
+            "x": 10,
+            "y": 56,
+            "w": 270,
+            "h": 50
+          },
+          "ok": true,
+          "issues": [],
+          "label": "run_jump",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/393x851_android_run_jump.png"
+        },
+        "daily": {
+          "state": "daily",
+          "settingsOpen": false,
+          "phase": "ready",
+          "vis": {
+            "x": 288,
+            "y": 57,
+            "w": 46,
+            "h": 46
+          },
+          "hit": {
+            "x": 284,
+            "y": 53,
+            "w": 54,
+            "h": 54
+          },
+          "cap": {
+            "width": 90,
+            "height": 36,
+            "top": 12,
+            "right": 385,
+            "bottom": 48,
+            "left": 295
+          },
+          "bar": null,
+          "ok": true,
+          "issues": [],
+          "label": "daily",
+          "shot": "/workspace/diving-game/wx_port/shots/gear_preview/393x851_android_daily.png"
+        }
+      },
+      "ok": true
+    }
+  ],
+  "errors": []
+}

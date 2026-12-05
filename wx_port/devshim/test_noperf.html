@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>noperf shim test</title>
+  <style>html,body{margin:0;background:#0b3d5c;overflow:hidden}</style>
+</head>
+<body>
+<script>
+(function(){
+  try { delete window.performance; } catch (e) {}
+  try {
+    Object.defineProperty(window, 'performance', {
+      configurable: true,
+      enumerable: false,
+      get: function(){ return undefined; }
+    });
+  } catch (e) {
+    try { window.performance = undefined; } catch (e2) {}
+  }
+  window.__WX_WIDTH = 390;
+  window.__WX_HEIGHT = 844;
+  document.documentElement.style.width = '390px';
+  document.documentElement.style.height = '844px';
+  document.body.style.width = '390px';
+  document.body.style.height = '844px';
+})();
+</script>
+<script src="./wx.js"></script>
+<script src="./require.js"></script>
+<script>
+window.__bootErr = null;
+window.__jsErrors = [];
+window.addEventListener('error', function(e){ window.__jsErrors.push(String(e.error && e.error.stack || e.message || e)); });
+window.addEventListener('unhandledrejection', function(e){ window.__jsErrors.push(String(e.reason && e.reason.stack || e.reason)); });
+(function(){
+  var raw = wx.getFileSystemManager.bind(wx);
+  wx.getFileSystemManager = function(){
+    var fs = raw();
+    fs.readFileSync = function(path){
+      throw new Error('not node js file system!path:' + path + '; go __invokeHandler__ readFileSync worker? false');
+    };
+    return fs;
+  };
+  window.__envProbe = {
+    perfType: typeof performance,
+    hasNow: !!(typeof performance !== 'undefined' && performance && performance.now)
+  };
+  try {
+    __require_setRoot('/');
+    var main = require('./js/main.js');
+    main.boot({ showFps: true });
+  } catch (e) {
+    window.__bootErr = String(e && e.stack || e);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+{
+  "ok": true,
+  "env": "devshim + headless Chrome; performance removed; readFileSync throws; not WeChat device",
+  "errors": [],
+  "jsErrors": [],
+  "bootErr": null,
+  "envProbe": {
+    "perfType": "undefined",
+    "hasNow": false
+  },
+  "hasT": "object",
+  "state": {
+    "state": "menu",
+    "mode": "play",
+    "phase": null,
+    "rot": null,
+    "airT": null,
+    "entered": null,
+    "viol": null,
+    "lvIdx": 0,
+    "low": null,
+    "lastRes": null,
+    "lastDailyRes": null,
+    "unlockedNew": false,
+    "firstChamp": false,
+    "daily": null,
+    "champ": false,
+    "cer": {
+      "T": 0,
+      "done": false,
+      "flagK": 0
+    },
+    "settingsOpen": false,
+    "drawErr": null,
+    "W": 390,
+    "H": 844
+  },
+  "hitIds": [
+    "btnStart",
+    "btnDaily",
+    "gear"
+  ],
+  "clock": {
+    "waitedMs": 405,
+    "fpsNote": "browser/shim, not WeChat device",
+    "overlay_ms": 16.67
+  },
+  "audio": {
+    "ctx": true,
+    "state": "running",
+    "settings": {
+      "music": true,
+      "sfx": true
+    }
+  },
+  "clips": {
+    "decoded": [
+      "good",
+      "bad"
+    ],
+    "err": null
+  },
+  "stateAfterClick": {
+    "state": "menu",
+    "mode": "play",
+    "phase": null,
+    "rot": null,
+    "airT": null,
+    "entered": null,
+    "viol": null,
+    "lvIdx": 0,
+    "low": null,
+    "lastRes": null,
+    "lastDailyRes": null,
+    "unlockedNew": false,
+    "firstChamp": false,
+    "daily": null,
+    "champ": false,
+    "cer": {
+      "T": 0,
+      "done": false,
+      "flagK": 0
+    },
+    "settingsOpen": false,
+    "drawErr": null,
+    "W": 390,
+    "H": 844
+  },
+  "jsErrorsAfter": [],
+  "shot": "/workspace/diving-game/wx_port/devshim/noperf_menu.png"
+}
